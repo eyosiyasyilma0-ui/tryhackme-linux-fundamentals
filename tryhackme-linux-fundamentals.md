@@ -40,4 +40,5 @@ The find command is used to search for files and directories.and I learned that 
 
 The grep command is used to search for specific text or patterns inside files.Find helps locate files, while grep helps search inside files. 
 
-https://github.com/eyosiyasyilma0-ui/tryhackme-linux-fundamentals/blob/main/Screenshot_2026-12-05_11_26_08.png?raw=true
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ecbea708-8d61-43e1-9fac-21cfe0321af8" />
+
