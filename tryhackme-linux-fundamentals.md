@@ -13,7 +13,7 @@ The whoami command is used to find out which user is currently logged into the s
 
 The echo command is used to display text in the terminal.
 
-https://github.com/eyosiyasyilma0-ui/tryhackme-linux-fundamentals/blob/main/Screenshot_2026-12-05_11_50_48.png?raw=true
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a1dd176c-5413-485d-a2d4-b6241ca7149b" />
 
 # Task two: Move around without ever touching a mouse
 In this section, I learned how to move around the Linux filesystem and check the contents of directories.
