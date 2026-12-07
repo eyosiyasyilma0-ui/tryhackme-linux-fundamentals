@@ -28,7 +28,7 @@ And also learned that cd .. command use to move back to the parent directory.
 
 The cat command is used to display the contents of a file directly in the terminal.
 
-https://github.com/eyosiyasyilma0-ui/tryhackme-linux-fundamentals/blob/main/Screenshot_2026-12-05_11_18_20.png?raw=true
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c7794702-fb79-456d-aada-97510ee9303c" />
 
 # Task three: Never search for things by hand again
 
