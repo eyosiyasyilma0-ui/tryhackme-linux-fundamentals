@@ -42,3 +42,20 @@ The grep command is used to search for specific text or patterns inside files.Fi
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ecbea708-8d61-43e1-9fac-21cfe0321af8" />
 
+# Task four: Linux Shell Operators(combining command)
+In this section, I learned how to combine commands and redirect their output using special characters called shell operators.
+
+The four operators introduced were &, &&, > and >>.
+
+This starts the sleep command in the background instead of making the terminal wait for it to finish.
+This COMMAND is useful when we want a command to continue running while perform other tasks.
+
+The && operator allows me to run multiple commands in sequence.
+The second command runs only if the first command completes successfully.
+
+The > operator is used to redirect the output of a command into a file.
+If the file does not exist, it creates it. If it already exists, its previous contents are overwritten.
+
+The >> operator also redirects output into a file, but it works differently from >.
+It adds new content to the end of an existing file without deleting its previous contents.
+
