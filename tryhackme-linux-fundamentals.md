@@ -59,3 +59,4 @@ If the file does not exist, it creates it. If it already exists, its previous co
 The >> operator also redirects output into a file, but it works differently from >.
 It adds new content to the end of an existing file without deleting its previous contents.
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/03eb3c56-1cef-4e7a-b1db-e18a723d5a06" />
